@@ -1,0 +1,36 @@
+{
+	"nodes":[
+		{"id":"5b0191ed79c99b8b","type":"group","x":-480,"y":-80,"width":1160,"height":1360,"color":"6","label":"Alur Pengerjaan Proyek"},
+		{"id":"d53423c5878ebcb6","type":"group","x":-365,"y":600,"width":959,"height":100,"label":"App Realization"},
+		{"id":"7fabb8fe2905cf9a","type":"group","x":-365,"y":152,"width":959,"height":100,"label":"Planning"},
+		{"id":"44b273ed5c67834c","type":"group","x":-365,"y":350,"width":959,"height":100,"label":"Organizing"},
+		{"id":"d8c79ffbce417c6f","type":"text","text":"Business & System Analysis (BSA)","x":-345,"y":172,"width":178,"height":60},
+		{"id":"c61b40b94e4e3f75","type":"text","text":"Data Architecture & Governance (DAG)","x":20,"y":172,"width":187,"height":60},
+		{"id":"61d1a4eae2d6fce9","type":"text","text":"System Design & Process Engineering (SDPE)","x":326,"y":172,"width":225,"height":60},
+		{"id":"ebc9b8399149568f","type":"text","text":"UI/UX & Product Design (UX)","x":-345,"y":620,"width":165,"height":60},
+		{"id":"1edf88eeeb74b082","type":"text","text":"Backend Engineering (BE)","x":0,"y":620,"width":226,"height":60},
+		{"id":"f88d70598cc4b067","type":"text","text":"Frontend Engineering (FE)","x":324,"y":620,"width":229,"height":60},
+		{"id":"fb769375a654681d","type":"text","text":"Knowledge & Resource Management (KRM)","x":8,"y":370,"width":211,"height":60},
+		{"id":"43bf59ff2fe06a4f","type":"text","text":"Product Planning & Delivery (PPD)","x":341,"y":370,"width":196,"height":50},
+		{"id":"5819ce476a75bfde","type":"text","text":"Project Management Office (PMO)","x":-345,"y":370,"width":194,"height":60},
+		{"id":"14701a4b70b94bbb","type":"text","text":"Quality Control & Assurance (QA/QC)","x":22,"y":800,"width":182,"height":60},
+		{"id":"47725ab9ee004a58","type":"text","text":"RELEASE","x":60,"y":1090,"width":107,"height":60,"color":"6"},
+		{"id":"c527527013c5b505","type":"text","text":"DevOps & Platform Engineering (DPE)","x":21,"y":946,"width":184,"height":60},
+		{"id":"c14cb54d4fd8e1d4","type":"text","text":"IDEA","x":-12,"y":-40,"width":250,"height":60,"color":"6"}
+	],
+	"edges":[
+		{"id":"9f7cf0f85e6e30a6","fromNode":"d8c79ffbce417c6f","fromSide":"bottom","toNode":"5819ce476a75bfde","toSide":"top"},
+		{"id":"c6ade44d2cb4c4c3","fromNode":"d8c79ffbce417c6f","fromSide":"right","toNode":"c61b40b94e4e3f75","toSide":"left"},
+		{"id":"7d4c5069ead9225b","fromNode":"c61b40b94e4e3f75","fromSide":"right","toNode":"61d1a4eae2d6fce9","toSide":"left"},
+		{"id":"62bafff696003cff","fromNode":"5819ce476a75bfde","fromSide":"right","toNode":"fb769375a654681d","toSide":"left","label":"+"},
+		{"id":"c3b328b9c14092e0","fromNode":"ebc9b8399149568f","fromSide":"right","toNode":"1edf88eeeb74b082","toSide":"left"},
+		{"id":"6b1e90e9b2ac3f9b","fromNode":"1edf88eeeb74b082","fromSide":"right","toNode":"f88d70598cc4b067","toSide":"left"},
+		{"id":"c54e53ad8507f464","fromNode":"1edf88eeeb74b082","fromSide":"left","toNode":"ebc9b8399149568f","toSide":"right"},
+		{"id":"1d119ad0977df7f3","fromNode":"fb769375a654681d","fromSide":"left","toNode":"5819ce476a75bfde","toSide":"right"},
+		{"id":"d2a7f80059d06f47","fromNode":"14701a4b70b94bbb","fromSide":"bottom","toNode":"c527527013c5b505","toSide":"top"},
+		{"id":"6b47ad6f6fcbd9c9","fromNode":"c527527013c5b505","fromSide":"bottom","toNode":"47725ab9ee004a58","toSide":"top"},
+		{"id":"532c244ae5a5ecd5","fromNode":"5819ce476a75bfde","fromSide":"bottom","toNode":"d53423c5878ebcb6","toSide":"top"},
+		{"id":"28a2eee8845b6f55","fromNode":"d53423c5878ebcb6","fromSide":"bottom","toNode":"14701a4b70b94bbb","toSide":"top"},
+		{"id":"43e02ce382b8123d","fromNode":"c14cb54d4fd8e1d4","fromSide":"bottom","toNode":"7fabb8fe2905cf9a","toSide":"top"}
+	]
+}
