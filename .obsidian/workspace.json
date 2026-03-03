@@ -4,24 +4,31 @@
     "type": "split",
     "children": [
       {
-        "id": "6813919dadab6a4e",
+        "id": "6c8787596b57b0da",
         "type": "tabs",
         "children": [
           {
-            "id": "905be258eba1f37f",
+            "id": "4ed3736c69b3821c",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "markdown",
               "state": {
-                "file": "Diagram Struktur Pengerjaan.canvas",
-                "viewState": {
-                  "x": -1.0624348464231446,
-                  "y": 682.8042666701674,
-                  "zoom": -1.2387003055679342
+                "file": "Agent Skills/Research Paper Assisting/Cultural Studies (qualitative-critical research)..md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
                 }
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "Diagram Struktur Pengerjaan"
+              "icon": "lucide-file",
+              "title": "Cultural Studies (qualitative-critical research)."
             }
           }
         ]
@@ -159,13 +166,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Diagram Struktur Pengerjaan.canvas",
+                "file": "Agent Skills/Research Paper Assisting/Cultural Studies (qualitative-critical research)..md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Diagram Struktur Pengerjaan"
+              "title": "Outline of Cultural Studies (qualitative-critical research)."
             }
           },
           {
@@ -179,7 +186,7 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
@@ -195,18 +202,56 @@
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
       "obsidian-git:Open Git source control": false,
-      "obsidian-kanban:Create new board": false
+      "obsidian-kanban:Create new board": false,
+      "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "421f13ad4bbe3010",
+  "active": "4ed3736c69b3821c",
   "lastOpenFiles": [
-    "Prinsip Dasar.md",
-    "Diagram Struktur Pengerjaan.canvas",
-    "create a link.md",
-    "Welcome.md",
-    "List Divisi.md",
-    "Urutan Kerja yang Benar (End-to-End Flow).md",
+    "Skripsi/SUMMARY.md",
+    "Skripsi/ABSTRACT.md",
+    "FPWD.md",
+    "Skripsi/FPWD.md",
+    "Skripsi",
+    "SUMMARY.md",
+    "ABSTRACT.md",
+    "Agent Skills/Research Paper Assisting/Sesuai Section/Writing Mode/BAB 3 - METHODOLOGICAL OPERATIONALIZATION WRITING MODE.md",
+    "Agent Skills/Research Paper Assisting/Sesuai Section/Writing Mode/BAB 2 - THEORETICAL & GAP REFINEMENT WRITING MODE.md",
+    "Agent Skills/Research Paper Assisting/Sesuai Section/Writing Mode/BAB 1 - FOCUSED REVISION PROTOCOL.md",
+    "Agent Skills/Research Paper Assisting/Sesuai Section/Writing Mode",
+    "Agent Skills/Research Paper Assisting/Sesuai Section/Audit Mode/BAB 3 - METHODOLOGICAL VALIDITY AUDIT.md",
+    "Agent Skills/Research Paper Assisting/Sesuai Section/Audit Mode/BAB 2 - THEORETICAL POSITIONING AUDIT.md",
+    "Agent Skills/Research Paper Assisting/Sesuai Section/Audit Mode/BAB 1 - PROBLEM CONSTRUCTION AUDIT.md",
+    "Agent Skills/Research Paper Assisting/Sesuai Section/Audit Mode",
+    "Agent Skills/Research Paper Assisting/Sesuai Section",
+    "skills-lock.json",
+    "Agent Skills/Research Paper Assisting/Cultural Studies (qualitative-critical research)..md",
+    "IDEA 1/App Flow (Project Context 4 AI).md",
+    "Agent Skills/Research Paper Assisting/Writing/Phase 1 - Research Paper Drafting Refinement Skill.md",
+    "Agent Skills/Research Paper Assisting/Writing/Phase 2 - Research Paper Theoretical Integration Skill.md",
+    "Agent Skills/Research Paper Assisting/Auditing/Phase 2 - Research Paper Theoretical Diagnostic Skill.md",
+    "Agent Skills/Research Paper Assisting/Auditing/Phase 1 - Proposal Structural Diagnosis Skill.md",
+    "Agent Skills/Research Paper Assisting/Writing",
+    "Agent Skills/Research Paper Assisting/Auditing",
+    "Agent Skills/Books Reading Development/Prompt Based/OUTCOMES/Active Recall & Meta-Mastery Skill.md",
+    "IDEA 1/Drawing 2026-02-27 22.13.21.excalidraw.md",
+    "Agent Skills/Research Paper Assisting",
     "Untitled",
-    "Untitled.base"
+    "Pasted Image 20260227233345_733.png",
+    "Pasted Image 20260227232528_292.png",
+    "Pasted Image 20260227232122_469.png",
+    "Pasted Image 20260227231704_612.png",
+    "Excalidraw/Scripts/Downloaded/Normalize Selected Arrows.svg",
+    "Untitled 1.base",
+    "Excalidraw/Scripts/Downloaded/Fixed spacing.md",
+    "Untitled Kanban.md",
+    "Agent Skills/Books Reading Development/Prompt Based/OUTCOMES/Guided Comprehension Paragraph Lock Skill.md",
+    "Divisi Content Strat/Yang harus dibuat.md",
+    "Excalidraw/Scripts/Downloaded/Normalize Selected Arrows.md",
+    "Excalidraw/Scripts/Downloaded/Mindmap format.svg",
+    "Excalidraw/Scripts/Downloaded/Mindmap format.md",
+    "Excalidraw/Scripts/Downloaded/Fixed spacing.svg",
+    "IDEA 1/Untitled.canvas",
+    "Diagram Struktur Pengerjaan.canvas"
   ]
 }

@@ -1,4 +1,7 @@
 [
   "obsidian-git",
-  "obsidian-kanban"
+  "obsidian-kanban",
+  "obsidian-zotero-desktop-connector",
+  "obsidian-excalidraw-plugin",
+  "obsidian-pandoc"
 ]
